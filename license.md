@@ -1,6 +1,6 @@
 PiOS License
 
-Copyright (C) 2024 <copyright holder>
+Copyright (C) 2024 <copyright trizist>
 
 Permission is hereby granted by the application software developer (“Software Developer”), free
 of charge, to any person obtaining a copy of this application, software and associated 
